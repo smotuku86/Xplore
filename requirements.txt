@@ -1,0 +1,4 @@
+numpy<2        # ROS 2 Humble's Python packages are built against numpy 1.x
+pyyaml
+matplotlib
+pytest

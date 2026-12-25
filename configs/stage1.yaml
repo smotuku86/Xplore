@@ -1,0 +1,16 @@
+# Stage 1: one drone, perfect position. All lengths in metres.
+seed: 0
+
+world:
+  width: 40.0
+  height: 30.0
+  resolution: 0.2       # side of one grid cell
+  min_room: 3.4         # shortest allowed room side
+  max_room: 9.0         # rooms longer than this are always split
+  corridor_width: 2.0
+  corridors: [1, 4]     # random from 1 to 4; or a fixed number, such as 3
+  door_width: 1.0
+  extra_door_prob: 0.25 # chance of a door between rooms that are already connected
+
+drone:
+  radius: 0.25

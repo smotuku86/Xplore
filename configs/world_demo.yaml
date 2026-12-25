@@ -1,0 +1,14 @@
+# A small, coarse building for tests/world/watch_generation.py, so that every
+# number in the grid is readable. Not for experiments. Lengths are in metres.
+seed: 0
+
+world:
+  width: 24.0
+  height: 18.0
+  resolution: 0.5
+  min_room: 4.5
+  max_room: 9.5
+  corridors: [1, 2]
+  corridor_width: 2.0
+  door_width: 1.0
+  extra_door_prob: 0.25
