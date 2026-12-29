@@ -14,3 +14,14 @@ world:
 
 drone:
   radius: 0.25
+  max_speed: 1.0        # metres per second
+  max_turn_rate: 120.0  # degrees per second
+  start_corner: 0       # 0 to 3
+  lidar:
+    range: 5.0
+    fov: 360.0          # degrees, centred on the heading; try 90 or 180
+    ray_spacing: 1.0    # degrees between rays
+    rate: 10.0          # scans per second
+
+sim:
+  time_step: 0.05       # seconds
